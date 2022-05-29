@@ -1,6 +1,3 @@
-
-## Build from source
-
 ### Jellyfin
 
 ```shell
