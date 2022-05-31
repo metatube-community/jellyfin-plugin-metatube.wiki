@@ -17,6 +17,7 @@
 
 ### 关于代理
 
+➤ 请看[关于代理](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%85%B3%E4%BA%8E%E4%BB%A3%E7%90%86)页面。
 
 ### 后端部署
 
