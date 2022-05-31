@@ -63,6 +63,8 @@ JavTube 集成了内置的演员提供源，可以通过演员名自动地搜索
 
 ## 问题反馈
 
+> 遇到问题前可以先查看[常见问题](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)中是否已存在类似的问题。
+
 - 如果你遇到任何的 BUG，欢迎来 [Issues](https://github.com/javtube/jellyfin-plugin-javtube/issues) 区报告。
 - 如果你有任何其他的问题，可以来 [Discussions](https://github.com/javtube/jellyfin-plugin-javtube/discussions) 或加入 [TG群](https://t.me/JavTubePlugin) 讨论。
 
