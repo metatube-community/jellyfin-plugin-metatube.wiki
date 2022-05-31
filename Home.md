@@ -15,6 +15,9 @@
 
 ## 如何使用
 
+### 关于代理
+
+
 ### 后端部署
 
 ➤ 请看[后端部署](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2)页面。
