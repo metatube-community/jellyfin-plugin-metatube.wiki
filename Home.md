@@ -4,14 +4,43 @@
 
 ## 主要原理
 
-- 通过`javtube-server`后端从
+- 通过`javtube-server`后端从相应[数据来源](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90)爬取数据并保存在数据库中。
+- 安装好的 JavTube 插件通过扫描到的本地文件名，向`javtube-server`请求查询，并下载相应的元数据与图片。
+
+> 其中，图像裁剪、人脸识别、自动翻译等诸多复杂的功能也均在服务端完成。
 
 ## 数据来源
 
-请看[数据来源](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90)页面。
+➤ 请看[数据来源](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90)页面。
 
 ## 如何使用
 
+### 后端部署
+
+➤ 请看[后端部署](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2)页面。
+
+### 插件安装
+
+➤ 请看[插件安装](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%85)页面。
+
+### 插件更新
+
+- 通过存储库 URL 添加的插件，Jellyfin会在后台自动更新。
+- Emby 版本的 JavTube 插件会通过计划任务自动更新。
+
+*需要重启 Jellyfin/Emby 服务，插件才会生效*
+
+### 插件配置
+
+- 
+
+### 插件配置
+
+### 具体使用
+
+### 演员头像
+
+### 特别建议
 
 ## 问题反馈
 
@@ -20,7 +49,7 @@
 
 ## 效果预览
 
-请看[效果预览](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E6%95%88%E6%9E%9C%E9%A2%84%E8%A7%88)页面。
+➤ 请看[效果预览](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E6%95%88%E6%9E%9C%E9%A2%84%E8%A7%88)页面。
 
 ## 授权许可
 
