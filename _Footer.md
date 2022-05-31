@@ -1,1 +1,1 @@
-[jellyfin-plugin-javtube](https://github.com/javtube/jellyfin-plugin-javtube) 由用爱发电❤️的 [javtube](https://github.com/javtube) 开发并维护。
+[Jellyfin.Plugin.Javtube](https://github.com/javtube/jellyfin-plugin-javtube) 由用爱发电❤️的 [JavTube](https://github.com/javtube) 项目成员开发并维护
