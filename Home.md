@@ -28,7 +28,7 @@
 - 通过存储库 URL 添加的插件，Jellyfin会在后台自动更新。
 - Emby 版本的 JavTube 插件会通过计划任务自动更新。
 
-*需要重启 Jellyfin/Emby 服务，插件才会生效*
+> 需要重启 Jellyfin/Emby 服务，插件才会生效。
 
 ### 插件配置
 
@@ -53,6 +53,9 @@ JavTube 集成了内置的演员提供源，可以通过演员名自动地搜索
 目前插件使用 [`GFriends`](https://github.com/xinxin8816/gfriends) 和 [`XsList`](https://xslist.org/zh) 作为演员信息与图片的提供源。
 
 ### 特别建议
+
+- 规范化的文件名可以提高影片识别的准确度，具体请看[命名规范](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83)页面。
+- 十分建议**仅**☑️勾选`JavTube`作为媒体库的刮削源以避免一些元数据刮削问题。
 
 ## 问题反馈
 
