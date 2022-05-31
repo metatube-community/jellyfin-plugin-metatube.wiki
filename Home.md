@@ -15,10 +15,6 @@
 
 ## 如何使用
 
-### 关于代理
-
-➤ 请看[关于代理](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%85%B3%E4%BA%8E%E4%BB%A3%E7%90%86)页面。
-
 ### 后端部署
 
 ➤ 请看[后端部署](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%90%8E%E7%AB%AF%E9%83%A8%E7%BD%B2)页面。
@@ -60,6 +56,10 @@ JavTube 集成了内置的演员提供源，可以通过演员名自动地搜索
 
 - 规范化的文件名可以提高影片识别的准确度，具体请看[命名规范](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83)页面。
 - 十分建议**仅**☑️勾选`JavTube`作为媒体库的刮削源以避免一些元数据刮削问题。
+
+### 关于代理
+
+➤ 请看[关于代理](https://github.com/javtube/jellyfin-plugin-javtube/wiki/%E5%85%B3%E4%BA%8E%E4%BB%A3%E7%90%86)页面。
 
 ## 问题反馈
 
