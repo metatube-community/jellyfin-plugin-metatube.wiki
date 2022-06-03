@@ -1,6 +1,6 @@
 ![Plugin Banner](https://raw.githubusercontent.com/javtube/jellyfin-plugin-javtube/main/docs/banner.png)
 
-<p align=center>可能是迄今为止为 Jellyfin/Emby 开发的最好用的 JAV 插件</p>
+<p align=center>另一个为 Jellyfin/Emby 开发的超级好用的 JAV 插件</p>
 
 ## 主要原理
 
