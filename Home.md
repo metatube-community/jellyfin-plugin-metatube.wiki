@@ -42,6 +42,10 @@
 - 如果你遇到任何的 BUG，欢迎来 [Issues](https://github.com/javtube/jellyfin-plugin-javtube/issues) 区提交。
 - 如果你有任何其他的问题，可以来 [Discussions](https://github.com/javtube/jellyfin-plugin-javtube/discussions) 或加入 [TG群](https://t.me/JavTubePlugin) 讨论。
 
+## 参与开发
+
+如果你擅长`C#`或`Go`语言且希望一同开发维护本项目，可以加入[TG群](https://t.me/JavTubePlugin)并私聊我。
+
 ## 授权许可
 
 本插件项目在 [MIT](https://github.com/javtube/jellyfin-plugin-javtube/blob/main/LICENSE) 许可授权下发行。此外，如果使用本项目表明还额外接受以下条款：
